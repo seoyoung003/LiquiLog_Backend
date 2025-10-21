@@ -1,0 +1,53 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime pids
+pids
+*.pid
+*.seed
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files (보안!)
+.env
+.env.*.local
+.env.*.dev
+.env.*.test
+.env.*.prod
+!.env.example
+
+# Cache
+.cache/
+.eslintcache/
+
+# Upload/storage/temp
+tmp/
+temp/
+uploads/
+storage/
+
+# Test/coverage outputs
+coverage/
+.nyc_output/
+
+# Editor/OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
